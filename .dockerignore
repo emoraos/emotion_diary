@@ -1,0 +1,14 @@
+**
+!scripts/Dockerfile
+!package.json
+!package-lock.json
+!server/*.mjs
+!shared/*.mjs
+**/.env*
+**/__pycache__
+**/node_modules
+**/tests
+**/*.test.*
+**/*.spec.*
+**/test_*.py
+**/*_test.py

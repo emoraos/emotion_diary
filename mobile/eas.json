@@ -1,0 +1,6 @@
+{
+  "cli": { "version": ">= 18.0.0" },
+  "build": {
+    "production": { "env": { "APP_ENV": "production" } }
+  }
+}

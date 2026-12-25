@@ -1,0 +1,19 @@
+name: finnox-emotion-diary
+
+services:
+  api:
+    build:
+      context: .
+      dockerfile: scripts/Dockerfile
+    env_file: .env
+    environment:
+      HOST: 0.0.0.0
+      PORT: "5173"
+      DATA_DIR: /app/data
+    ports:
+      - "127.0.0.1:${PORT:-5173}:5173"
+    volumes:
+      - data:/app/data
+
+volumes:
+  data:
